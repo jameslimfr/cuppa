@@ -54,9 +54,14 @@ public final class Test {
      */
     public final Options options;
 
+    /**
+     * The source location where this test was defined (file name and line number), or {@code null} if unavailable.
+     */
+    public final StackTraceElement sourceLocation;
+
     // Package private. Use TestBuilder.
     Test(Behaviour behaviour, Class<?> testClass, String description, Optional<TestFunction> function,
-            Options options) {
+            Options options, StackTraceElement sourceLocation) {
         Objects.requireNonNull(behaviour, "Test must have a behaviour");
         Objects.requireNonNull(testClass, "Test must have a testClass");
         Objects.requireNonNull(description, "Test must have a description");
@@ -66,6 +71,7 @@ public final class Test {
         this.description = description;
         this.function = function;
         this.options = options;
+        this.sourceLocation = sourceLocation;
     }
 
     /**
@@ -78,7 +84,8 @@ public final class Test {
                 .setTestClass(testClass)
                 .setDescription(description)
                 .setFunction(function)
-                .setOptions(options);
+                .setOptions(options)
+                .setSourceLocation(sourceLocation);
     }
 
     @Override
@@ -94,12 +101,13 @@ public final class Test {
             && Objects.equals(testClass, test.testClass)
             && Objects.equals(description, test.description)
             && Objects.equals(function, test.function)
-            && Objects.equals(options, test.options);
+            && Objects.equals(options, test.options)
+            && Objects.equals(sourceLocation, test.sourceLocation);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(behaviour, testClass, description, function, options);
+        return Objects.hash(behaviour, testClass, description, function, options, sourceLocation);
     }
 
     @Override
@@ -109,6 +117,7 @@ public final class Test {
             + ", testClass=" + testClass
             + ", description='" + description + '\''
             + ", options=" + options
+            + ", sourceLocation=" + sourceLocation
             + '}';
     }
 }

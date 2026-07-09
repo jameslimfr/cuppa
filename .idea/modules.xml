@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/cuppa-parent.iml" filepath="$PROJECT_DIR$/.idea/modules/cuppa-parent.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/cuppa/cuppa-parent.cuppa.iml" filepath="$PROJECT_DIR$/.idea/modules/cuppa/cuppa-parent.cuppa.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/cuppa-junit/cuppa-parent.cuppa-junit.iml" filepath="$PROJECT_DIR$/.idea/modules/cuppa-junit/cuppa-parent.cuppa-junit.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/cuppa-junit/cuppa-parent.cuppa-junit.main.iml" filepath="$PROJECT_DIR$/.idea/modules/cuppa-junit/cuppa-parent.cuppa-junit.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/cuppa-junit/cuppa-parent.cuppa-junit.test.iml" filepath="$PROJECT_DIR$/.idea/modules/cuppa-junit/cuppa-parent.cuppa-junit.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/cuppa-surefire/cuppa-parent.cuppa-surefire.iml" filepath="$PROJECT_DIR$/.idea/modules/cuppa-surefire/cuppa-parent.cuppa-surefire.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/cuppa-surefire/cuppa-parent.cuppa-surefire.main.iml" filepath="$PROJECT_DIR$/.idea/modules/cuppa-surefire/cuppa-parent.cuppa-surefire.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/cuppa-surefire/cuppa-parent.cuppa-surefire.test.iml" filepath="$PROJECT_DIR$/.idea/modules/cuppa-surefire/cuppa-parent.cuppa-surefire.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/cuppa/cuppa-parent.cuppa.main.iml" filepath="$PROJECT_DIR$/.idea/modules/cuppa/cuppa-parent.cuppa.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/cuppa/cuppa-parent.cuppa.test.iml" filepath="$PROJECT_DIR$/.idea/modules/cuppa/cuppa-parent.cuppa.test.iml" />
+    </modules>
+  </component>
+</project>

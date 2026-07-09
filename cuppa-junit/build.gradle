@@ -3,4 +3,6 @@ description = 'Cuppa JUnit Integration'
 dependencies {
     compile project(':cuppa')
     provided group: 'junit', name: 'junit', version: '4.12', transitive: false
+    // IntelliJ's junit-rt.jar provides JUnitTestTreeNodeManager (SPI used at runtime only under IntelliJ).
+    provided files('/Applications/IntelliJ IDEA CE.app/Contents/plugins/junit/lib/junit-rt.jar')
 }

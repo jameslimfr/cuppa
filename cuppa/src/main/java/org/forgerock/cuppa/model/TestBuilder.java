@@ -29,6 +29,7 @@ public final class TestBuilder {
     private String description;
     private Optional<TestFunction> function;
     private Options options = Options.EMPTY;
+    private StackTraceElement sourceLocation;
 
     /**
      * Sets the behaviour, which controls how the test behaves.
@@ -85,10 +86,21 @@ public final class TestBuilder {
     }
 
     /**
+     * Sets the source location where this test was defined.
+     *
+     * @param sourceLocation The stack trace element representing the call site.
+     * @return this {@code TestBuilder}.
+     */
+    public TestBuilder setSourceLocation(StackTraceElement sourceLocation) {
+        this.sourceLocation = sourceLocation;
+        return this;
+    }
+
+    /**
      * Constructs a {@link Test} using the values set on this builder.
      * @return A new {@link Test}.
      */
     public Test build() {
-        return new Test(behaviour, testClass, description, function, options);
+        return new Test(behaviour, testClass, description, function, options, sourceLocation);
     }
 }

@@ -25,6 +25,7 @@ import java.util.Deque;
 import java.util.HashSet;
 import java.util.Optional;
 import java.util.Set;
+import java.util.stream.Stream;
 
 import org.forgerock.cuppa.Cuppa;
 import org.forgerock.cuppa.CuppaException;
@@ -217,8 +218,17 @@ public enum TestContainer {
                 .setDescription(description)
                 .setFunction(function)
                 .setOptions(options)
+                .setSourceLocation(captureSourceLocation())
                 .build();
         context.getCurrentDescribeBlock().addTest(test);
+    }
+
+    private static StackTraceElement captureSourceLocation() {
+        return Stream.of(Thread.currentThread().getStackTrace())
+                .filter(f -> !f.getClassName().startsWith("org.forgerock.cuppa")
+                        && !f.getClassName().startsWith("java.lang.Thread"))
+                .findFirst()
+                .orElse(null);
     }
 
 

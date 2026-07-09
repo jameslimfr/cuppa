@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Gradle: org.apache.maven.surefire:surefire-api:2.22.2" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.apache.maven.surefire" artifactId="surefire-api" version="2.22.2" baseVersion="2.22.2" />
+    <CLASSES>
+      <root url="jar://$MAVEN_REPOSITORY$/org/apache/maven/surefire/surefire-api/2.22.2/surefire-api-2.22.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

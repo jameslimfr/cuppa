@@ -61,8 +61,12 @@ public final class CuppaRunner extends Runner {
         Description description = createSuiteDescription(ReporterSupport.getDescription(testBlock),
                 ReporterSupport.getFullDescription(testBlock, parents));
         List<TestBlock> newParents = Stream.concat(parents.stream(), Stream.of(testBlock)).collect(Collectors.toList());
-        testBlock.tests.forEach(test -> description.addChild(createTestDescription(test.testClass.getName(),
-                test.description, ReporterSupport.getFullDescription(test, newParents))));
+        testBlock.tests.forEach(test -> {
+            Description testDescription = createTestDescription(test.testClass.getName(),
+                    test.description, ReporterSupport.getFullDescription(test, newParents));
+            CuppaLocations.register(testDescription, test.testClass, test.sourceLocation);
+            description.addChild(testDescription);
+        });
         testBlock.testBlocks.forEach(b -> description.addChild(getDescriptionOfDescribeBlock(b, newParents)));
         return description;
     }
